@@ -1,0 +1,14 @@
+{
+  "key.marvis.toggle_hud": "Open/close MARVIS HUD",
+  "key.marvis.push_to_talk": "Push-to-talk",
+  "key.marvis.voice_conversation": "Start/stop voice conversation",
+  "key.marvis.silent": "Toggle silent mode",
+  "key.marvis.settings": "Open MARVIS settings",
+  "key.marvis.status": "Display system status",
+  "key.marvis.chat": "Open text chat",
+  "key.marvis.inventory": "Analyse inventory",
+  "key.marvis.scan": "Scan surroundings",
+  "key.marvis.yes": "Answer MARVIS: Yes",
+  "key.marvis.no": "Answer MARVIS: No",
+  "key.category.marvis.main": "MARVIS"
+}

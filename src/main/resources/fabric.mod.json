@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "marvis",
+  "version": "${version}",
+  "name": "MARVIS",
+  "description": "JARVIS-inspired client-side AI assistant: status monitor, alerts, inventory and entity awareness.",
+  "authors": ["MARVIS"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["marvis.MarvisClient"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
