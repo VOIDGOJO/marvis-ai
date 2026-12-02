@@ -58,7 +58,7 @@ public class SettingsScreen extends Screen {
                 intCycle("Timeout (s)", () -> c.timeoutSeconds, v -> c.timeoutSeconds = v, 10, 20, 30, 60);
             }
             case 2 -> {
-                text("AI API key (stored locally, never logged)", () -> c.apiKey, v -> c.apiKey = v.trim(), true, 300);
+                text("AI API key (stored locally, never logged - keep hidden on stream)", () -> c.apiKey, v -> c.apiKey = v.trim(), true, 300);
                 text("Speech-to-text API key (blank = same key)", () -> c.sttApiKey, v -> c.sttApiKey = v.trim(), true, 300);
                 text("Speech-to-text URL", () -> c.sttBaseUrl, v -> c.sttBaseUrl = v, false, 300);
             }
@@ -169,7 +169,6 @@ public class SettingsScreen extends Screen {
         int x = nextX(true);
         EditBox eb = new EditBox(font, x, rowY + 12, w, 16, Component.literal(label));
         eb.setMaxLength(300); eb.setValue(get.get());
-        if (secret) eb.setFormatter((s, i) -> FormattedCharSequence.forward("*".repeat(s.length()), Style.EMPTY));
         eb.setResponder(set);
         addRenderableWidget(eb);
         labelPos.add(new int[]{x, rowY}); labelText.add(label);
